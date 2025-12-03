@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<connectionStrings>
+  <!-- Copia este archivo a "connectionStrings.config" y rellena con tus credenciales locales. NO subir el archivo real al repositorio. -->
+  <add name="DefaultConnection" connectionString="Server=REPLACE_ME;Database=REPLACE_ME;Integrated Security=True" providerName="System.Data.SqlClient" />
+</connectionStrings>

@@ -1,0 +1,94 @@
+# .gitignore para proyecto ASP.NET Web Forms (Visual Studio, .NET Framework)
+# Generado para EmployeeApp
+
+# Build output
+/bin/
+/obj/
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.dbmdl
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+.nuget/
+
+# Publish / deployment
+_PublishedWebsites/
+publish/
+*.Publish.xml
+*.publishsettings
+*.pubxml
+*.pubxml.user
+Properties/PublishProfiles/*
+
+# IIS Express / Local IIS
+IISExpress/
+/.vs/**/applicationhost.config
+
+# ASP.NET specific
+App_Data/*.mdf
+App_Data/*.ldf
+App_Data/*.ndf
+App_Data/*.log
+web.config.user
+*._UpgradeReport_Files
+aspnet_client/
+ClientBin/
+
+# Logs, caches y temporales
+*.log
+npm-debug.log
+yarn-error.log
+TestResults/
+*.cache
+*.tlog
+
+# Node / frontend
+node_modules/
+wwwroot/node_modules/
+
+# IDEs y herramientas
+.idea/
+*.sublime-workspace
+_ReSharper*/
+*.DotSettings.user
+
+# User-specific or secrets
+secrets.json
+*.pfx
+connectionStrings.config
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporal / backup
+*.tmp
+*.temp
+~$*
+*.bak
+
+# Otros
+*.psess
+*.vsp
+ExtensionPackages/
+
+# Mantener archivos de proyecto y código fuente en Git
+!/*.sln
+!/**/*.csproj
+!Web.config
+
+# Fin
